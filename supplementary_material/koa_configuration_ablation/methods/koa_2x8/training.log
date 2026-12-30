@@ -1,0 +1,459 @@
+2026-08-10 07:48:49.799905: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE4.1 SSE4.2 AVX AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-08-10 07:48:50.982280: I external/local_xla/xla/stream_executor/cuda/cuda_executor.cc:998] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero. See more at https://github.com/torvalds/linux/blob/v6.0/Documentation/ABI/testing/sysfs-bus-pci#L344-L355
+2026-08-10 07:48:51.007010: I external/local_xla/xla/stream_executor/cuda/cuda_executor.cc:998] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero. See more at https://github.com/torvalds/linux/blob/v6.0/Documentation/ABI/testing/sysfs-bus-pci#L344-L355
+2026-08-10 07:48:51.007152: I external/local_xla/xla/stream_executor/cuda/cuda_executor.cc:998] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero. See more at https://github.com/torvalds/linux/blob/v6.0/Documentation/ABI/testing/sysfs-bus-pci#L344-L355
+{
+  "algorithm": "koa",
+  "koa_planets": 2,
+  "koa_iterations": 8,
+  "search_evaluations_per_fold": 16,
+  "search_seed": 0,
+  "candidate_seed_policy": "fixed within each fold",
+  "deterministic_ops": true,
+  "folds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "ensemble_seeds": 2,
+  "final_epochs": 160,
+  "resume_dir": "/home/lcy/Series2Image/src/cnn-lstmwithattention/koa_configuration_ablation_6dataset/results/koa_p2_i8_e16/run_20260809_koa_config_ablation_deterministic_v2_seed0"
+}
+loading synchronized six-sensor datasets...
+results=/home/lcy/Series2Image/src/cnn-lstmwithattention/koa_configuration_ablation_6dataset/results/koa_p2_i8_e16/run_20260809_koa_config_ablation_deterministic_v2_seed0
+
+=== Fold 1 ===
+train=['xmu_3', 'xmu_4', 'xmu_5', 'xmu_6'] val=['xmu_2'] test=['xmu_1']
+samples train=5965 val=369 test=436 shape=(24, 6, 25, 6)
+  KOA iteration 1/8
+2026-08-10 07:49:02.047246: I external/local_xla/xla/stream_executor/cuda/cuda_executor.cc:998] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero. See more at https://github.com/torvalds/linux/blob/v6.0/Documentation/ABI/testing/sysfs-bus-pci#L344-L355
+2026-08-10 07:49:02.047412: I external/local_xla/xla/stream_executor/cuda/cuda_executor.cc:998] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero. See more at https://github.com/torvalds/linux/blob/v6.0/Documentation/ABI/testing/sysfs-bus-pci#L344-L355
+2026-08-10 07:49:02.047489: I external/local_xla/xla/stream_executor/cuda/cuda_executor.cc:998] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero. See more at https://github.com/torvalds/linux/blob/v6.0/Documentation/ABI/testing/sysfs-bus-pci#L344-L355
+2026-08-10 07:49:02.097099: I external/local_xla/xla/stream_executor/cuda/cuda_executor.cc:998] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero. See more at https://github.com/torvalds/linux/blob/v6.0/Documentation/ABI/testing/sysfs-bus-pci#L344-L355
+2026-08-10 07:49:02.097199: I external/local_xla/xla/stream_executor/cuda/cuda_executor.cc:998] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero. See more at https://github.com/torvalds/linux/blob/v6.0/Documentation/ABI/testing/sysfs-bus-pci#L344-L355
+2026-08-10 07:49:02.097264: I external/local_xla/xla/stream_executor/cuda/cuda_executor.cc:998] successful NUMA node read from SysFS had negative value (-1), but there must be at least one NUMA node, so returning NUMA node zero. See more at https://github.com/torvalds/linux/blob/v6.0/Documentation/ABI/testing/sysfs-bus-pci#L344-L355
+2026-08-10 07:49:02.097315: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1928] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 6299 MB memory:  -> device: 0, name: NVIDIA GeForce RTX 4060 Laptop GPU, pci bus id: 0000:01:00.0, compute capability: 8.9
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+W0000 00:00:1786319342.188380  648988 asm_compiler.cc:252] Falling back to the CUDA driver for PTX compilation; ptxas does not support CC 8.9
+W0000 00:00:1786319342.188404  648988 asm_compiler.cc:255] Used ptxas at /usr/bin/ptxas
+2026-08-10 07:49:02.188446: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:02.775291: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:02.775447: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:02.775564: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:02.775679: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:02.775697: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:02.775712: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:02.777270: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:02.777896: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:02.963104: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:02.963154: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:02.963267: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:02.963771: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:02.965140: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:02.965741: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:02.966474: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:02.966590: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:02.966793: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.143970: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.195947: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.197746: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.197774: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.197795: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.197895: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.198091: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.199592: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.201350: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.222196: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.222263: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.222748: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.224303: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.225285: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.226016: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.227276: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.228282: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.325034: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.345711: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.357593: I external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:465] Loaded cuDNN version 8907
+2026-08-10 07:49:13.405890: W external/local_xla/xla/stream_executor/gpu/redzone_allocator.cc:321] UNIMPLEMENTED: /usr/bin/ptxas ptxas too old. Falling back to the driver to compile.
+Relying on driver to perform ptx compilation. 
+Modify $PATH to customize ptxas location.
+This message will be only logged once.
+2026-08-10 07:49:13.407886: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.433801: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.436244: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.563977: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.566212: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.566234: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.566259: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.566886: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.567389: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.567809: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.569943: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.569975: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.570307: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.571383: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.571702: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.572274: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.574201: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.574510: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.574737: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.574905: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.575473: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.575771: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.575921: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.576069: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.576098: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.576576: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.576601: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.577160: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.577718: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.579035: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.579166: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.579187: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.579642: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.579954: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.579984: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.581139: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.582172: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.582205: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.584293: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.592283: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.592316: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.592873: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.593677: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.593697: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.594474: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.595787: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.596763: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.597415: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.881134: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.906013: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.937816: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:13.987671: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:14.014342: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:14.083117: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:14.083192: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:14.083673: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:14.084157: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:14.084823: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:14.086083: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:14.086153: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+2026-08-10 07:49:14.086344: W tensorflow/compiler/mlir/tools/kernel_gen/transforms/gpu_kernel_to_blob_pass.cc:190] Failed to compile generated PTX with ptxas. Falling back to compilation by driver.
+    planet 1: val_accuracy=0.9892
+    planet 2: val_accuracy=0.9729
+  KOA iteration 2/8
+    planet 1: val_accuracy=0.9892
+    planet 2: val_accuracy=0.9892
+  KOA iteration 3/8
+    planet 1: val_accuracy=0.9892
+    planet 2: val_accuracy=0.9864
+  KOA iteration 4/8
+    planet 1: val_accuracy=0.9919
+    planet 2: val_accuracy=0.9919
+  KOA iteration 5/8
+    planet 1: val_accuracy=0.9973
+    planet 2: val_accuracy=0.9919
+  KOA iteration 6/8
+    planet 1: val_accuracy=0.9837
+    planet 2: val_accuracy=0.9892
+  KOA iteration 7/8
+    planet 1: val_accuracy=0.9864
+    planet 2: val_accuracy=0.9864
+  KOA iteration 8/8
+    planet 1: val_accuracy=0.9919
+    planet 2: val_accuracy=0.9783
+hyperparameters={'num_heads': 4, 'd_model': 128, 'dropout_rate': 0.20624111420574315, 'filters': 90, 'kernel_size': 5, 'learning_rate_log10': -3.501217745824384, 'weight_decay_log10': -4.525053356291734, 'koa_validation_accuracy': 0.9972899556159973, 'koa_search_seconds': 3894.340532629052}
+
+Epoch 13: ReduceLROnPlateau reducing learning rate to 0.0001576711656525731.
+
+Epoch 18: ReduceLROnPlateau reducing learning rate to 7.883558282628655e-05.
+
+Epoch 23: ReduceLROnPlateau reducing learning rate to 3.941779141314328e-05.
+
+Epoch 28: ReduceLROnPlateau reducing learning rate to 1.970889570657164e-05.
+Epoch 28: early stopping
+Restoring model weights from the end of the best epoch: 8.
+
+Epoch 12: ReduceLROnPlateau reducing learning rate to 0.0001576711656525731.
+
+Epoch 17: ReduceLROnPlateau reducing learning rate to 7.883558282628655e-05.
+
+Epoch 22: ReduceLROnPlateau reducing learning rate to 3.941779141314328e-05.
+
+Epoch 27: ReduceLROnPlateau reducing learning rate to 1.970889570657164e-05.
+Epoch 27: early stopping
+Restoring model weights from the end of the best epoch: 7.
+fold 1 raw_accuracy=0.9725 causal_accuracy=0.9725 causal_width=1
+
+=== Fold 2 ===
+train=['xmu_1', 'xmu_4', 'xmu_5', 'xmu_6'] val=['xmu_3'] test=['xmu_2']
+samples train=6230 val=366 test=369 shape=(24, 6, 25, 6)
+  KOA iteration 1/8
+    planet 1: val_accuracy=0.9645
+    planet 2: val_accuracy=0.9617
+  KOA iteration 2/8
+    planet 1: val_accuracy=0.9590
+    planet 2: val_accuracy=0.9617
+  KOA iteration 3/8
+    planet 1: val_accuracy=0.9645
+    planet 2: val_accuracy=0.9754
+  KOA iteration 4/8
+    planet 1: val_accuracy=0.9563
+    planet 2: val_accuracy=0.9536
+  KOA iteration 5/8
+    planet 1: val_accuracy=0.9454
+    planet 2: val_accuracy=0.9536
+  KOA iteration 6/8
+    planet 1: val_accuracy=0.9426
+    planet 2: val_accuracy=0.9590
+  KOA iteration 7/8
+    planet 1: val_accuracy=0.9536
+    planet 2: val_accuracy=0.9617
+  KOA iteration 8/8
+    planet 1: val_accuracy=0.9699
+    planet 2: val_accuracy=0.9754
+hyperparameters={'num_heads': 5, 'd_model': 180, 'dropout_rate': 0.24860607739433857, 'filters': 109, 'kernel_size': 6, 'learning_rate_log10': -3.6629769974274815, 'weight_decay_log10': -4.529071683731403, 'koa_validation_accuracy': 0.9754098653793335, 'koa_search_seconds': 4846.970286440919}
+
+Epoch 12: ReduceLROnPlateau reducing learning rate to 0.00010864081559702754.
+
+Epoch 19: ReduceLROnPlateau reducing learning rate to 5.432040779851377e-05.
+
+Epoch 24: ReduceLROnPlateau reducing learning rate to 2.7160203899256885e-05.
+Epoch 27: early stopping
+Restoring model weights from the end of the best epoch: 7.
+
+Epoch 13: ReduceLROnPlateau reducing learning rate to 0.00010864081559702754.
+
+Epoch 18: ReduceLROnPlateau reducing learning rate to 5.432040779851377e-05.
+
+Epoch 23: ReduceLROnPlateau reducing learning rate to 2.7160203899256885e-05.
+Epoch 27: early stopping
+Restoring model weights from the end of the best epoch: 7.
+fold 2 raw_accuracy=0.9837 causal_accuracy=0.9837 causal_width=1
+
+=== Fold 3 ===
+train=['xmu_1', 'xmu_2', 'xmu_5', 'xmu_6'] val=['xmu_4'] test=['xmu_3']
+samples train=6056 val=417 test=366 shape=(24, 6, 25, 6)
+  KOA iteration 1/8
+    planet 1: val_accuracy=0.9544
+    planet 2: val_accuracy=0.9568
+  KOA iteration 2/8
+    planet 1: val_accuracy=0.9544
+    planet 2: val_accuracy=0.9616
+  KOA iteration 3/8
+    planet 1: val_accuracy=0.9616
+    planet 2: val_accuracy=0.9664
+  KOA iteration 4/8
+    planet 1: val_accuracy=0.9520
+    planet 2: val_accuracy=0.9664
+  KOA iteration 5/8
+    planet 1: val_accuracy=0.9568
+    planet 2: val_accuracy=0.9736
+  KOA iteration 6/8
+    planet 1: val_accuracy=0.9472
+    planet 2: val_accuracy=0.9640
+  KOA iteration 7/8
+    planet 1: val_accuracy=0.9544
+    planet 2: val_accuracy=0.9400
+  KOA iteration 8/8
+    planet 1: val_accuracy=0.9616
+    planet 2: val_accuracy=0.9616
+hyperparameters={'num_heads': 2, 'd_model': 126, 'dropout_rate': 0.18801920699087193, 'filters': 160, 'kernel_size': 4, 'learning_rate_log10': -3.1280194171683555, 'weight_decay_log10': -4.5663457458247105, 'koa_validation_accuracy': 0.973621129989624, 'koa_search_seconds': 6433.171786661027}
+
+Epoch 14: ReduceLROnPlateau reducing learning rate to 0.00037234934279695153.
+
+Epoch 19: ReduceLROnPlateau reducing learning rate to 0.00018617467139847577.
+
+Epoch 25: ReduceLROnPlateau reducing learning rate to 9.308733569923788e-05.
+
+Epoch 38: ReduceLROnPlateau reducing learning rate to 4.654366784961894e-05.
+
+Epoch 43: ReduceLROnPlateau reducing learning rate to 2.327183392480947e-05.
+
+Epoch 48: ReduceLROnPlateau reducing learning rate to 1.1635916962404735e-05.
+
+Epoch 53: ReduceLROnPlateau reducing learning rate to 1e-05.
+Epoch 58: early stopping
+Restoring model weights from the end of the best epoch: 38.
+
+Epoch 18: ReduceLROnPlateau reducing learning rate to 0.00037234934279695153.
+
+Epoch 23: ReduceLROnPlateau reducing learning rate to 0.00018617467139847577.
+
+Epoch 28: ReduceLROnPlateau reducing learning rate to 9.308733569923788e-05.
+
+Epoch 33: ReduceLROnPlateau reducing learning rate to 4.654366784961894e-05.
+
+Epoch 38: ReduceLROnPlateau reducing learning rate to 2.327183392480947e-05.
+
+Epoch 43: ReduceLROnPlateau reducing learning rate to 1.1635916962404735e-05.
+
+Epoch 48: ReduceLROnPlateau reducing learning rate to 1e-05.
+Epoch 50: early stopping
+Restoring model weights from the end of the best epoch: 30.
+fold 3 raw_accuracy=0.9672 causal_accuracy=0.9672 causal_width=1
+
+=== Fold 4 ===
+train=['xmu_1', 'xmu_2', 'xmu_3', 'xmu_6'] val=['xmu_5'] test=['xmu_4']
+samples train=5981 val=384 test=417 shape=(24, 6, 25, 6)
+  KOA iteration 1/8
+    planet 1: val_accuracy=0.9844
+    planet 2: val_accuracy=0.9844
+  KOA iteration 2/8
+    planet 1: val_accuracy=0.9844
+    planet 2: val_accuracy=0.9740
+  KOA iteration 3/8
+    planet 1: val_accuracy=0.9766
+    planet 2: val_accuracy=0.9792
+  KOA iteration 4/8
+    planet 1: val_accuracy=0.9948
+    planet 2: val_accuracy=0.9740
+  KOA iteration 5/8
+    planet 1: val_accuracy=0.9896
+    planet 2: val_accuracy=0.9766
+  KOA iteration 6/8
+    planet 1: val_accuracy=0.9844
+    planet 2: val_accuracy=0.9844
+  KOA iteration 7/8
+    planet 1: val_accuracy=0.9818
+    planet 2: val_accuracy=0.9870
+  KOA iteration 8/8
+    planet 1: val_accuracy=0.9740
+    planet 2: val_accuracy=0.9297
+hyperparameters={'num_heads': 4, 'd_model': 112, 'dropout_rate': 0.23082390703165584, 'filters': 98, 'kernel_size': 5, 'learning_rate_log10': -3.5198720792360705, 'weight_decay_log10': -4.33744641602596, 'koa_validation_accuracy': 0.9947916865348816, 'koa_search_seconds': 4270.90318884002}
+
+Epoch 10: ReduceLROnPlateau reducing learning rate to 0.00015104206977412105.
+
+Epoch 15: ReduceLROnPlateau reducing learning rate to 7.552103488706052e-05.
+
+Epoch 20: ReduceLROnPlateau reducing learning rate to 3.776051744353026e-05.
+
+Epoch 25: ReduceLROnPlateau reducing learning rate to 1.888025872176513e-05.
+Epoch 28: early stopping
+Restoring model weights from the end of the best epoch: 8.
+
+Epoch 9: ReduceLROnPlateau reducing learning rate to 0.00015104206977412105.
+
+Epoch 14: ReduceLROnPlateau reducing learning rate to 7.552103488706052e-05.
+
+Epoch 19: ReduceLROnPlateau reducing learning rate to 3.776051744353026e-05.
+
+Epoch 24: ReduceLROnPlateau reducing learning rate to 1.888025872176513e-05.
+Epoch 24: early stopping
+Restoring model weights from the end of the best epoch: 4.
+fold 4 raw_accuracy=0.9544 causal_accuracy=0.9544 causal_width=1
+
+=== Fold 5 ===
+train=['xmu_1', 'xmu_2', 'xmu_3', 'xmu_4'] val=['xmu_6'] test=['xmu_5']
+samples train=6233 val=350 test=384 shape=(24, 6, 25, 6)
+  KOA iteration 1/8
+    planet 1: val_accuracy=0.9400
+    planet 2: val_accuracy=0.9514
+  KOA iteration 2/8
+    planet 1: val_accuracy=0.9486
+    planet 2: val_accuracy=0.9514
+  KOA iteration 3/8
+    planet 1: val_accuracy=0.9571
+    planet 2: val_accuracy=0.9543
+  KOA iteration 4/8
+    planet 1: val_accuracy=0.9600
+    planet 2: val_accuracy=0.9657
+  KOA iteration 5/8
+    planet 1: val_accuracy=0.9486
+    planet 2: val_accuracy=0.9543
+  KOA iteration 6/8
+    planet 1: val_accuracy=0.9543
+    planet 2: val_accuracy=0.9600
+  KOA iteration 7/8
+    planet 1: val_accuracy=0.9514
+    planet 2: val_accuracy=0.9457
+  KOA iteration 8/8
+    planet 1: val_accuracy=0.9486
+    planet 2: val_accuracy=0.9543
+hyperparameters={'num_heads': 2, 'd_model': 108, 'dropout_rate': 0.1517135243391564, 'filters': 111, 'kernel_size': 6, 'learning_rate_log10': -3.178130477660176, 'weight_decay_log10': -5.629198221570355, 'koa_validation_accuracy': 0.9657142758369446, 'koa_search_seconds': 5391.307877870044}
+
+Epoch 20: ReduceLROnPlateau reducing learning rate to 0.0003317718510515988.
+
+Epoch 25: ReduceLROnPlateau reducing learning rate to 0.0001658859255257994.
+
+Epoch 30: ReduceLROnPlateau reducing learning rate to 8.29429627628997e-05.
+
+Epoch 35: ReduceLROnPlateau reducing learning rate to 4.147148138144985e-05.
+Epoch 39: early stopping
+Restoring model weights from the end of the best epoch: 19.
+
+Epoch 13: ReduceLROnPlateau reducing learning rate to 0.0003317718510515988.
+
+Epoch 18: ReduceLROnPlateau reducing learning rate to 0.0001658859255257994.
+
+Epoch 23: ReduceLROnPlateau reducing learning rate to 8.29429627628997e-05.
+
+Epoch 28: ReduceLROnPlateau reducing learning rate to 4.147148138144985e-05.
+
+Epoch 33: ReduceLROnPlateau reducing learning rate to 2.0735740690724924e-05.
+Epoch 33: early stopping
+Restoring model weights from the end of the best epoch: 13.
+fold 5 raw_accuracy=0.9948 causal_accuracy=0.9948 causal_width=1
+
+=== Fold 6 ===
+train=['xmu_2', 'xmu_3', 'xmu_4', 'xmu_5'] val=['xmu_1'] test=['xmu_6']
+samples train=6043 val=436 test=350 shape=(24, 6, 25, 6)
+  KOA iteration 1/8
+    planet 1: val_accuracy=0.9725
+    planet 2: val_accuracy=0.9450
+  KOA iteration 2/8
+    planet 1: val_accuracy=0.9702
+    planet 2: val_accuracy=0.9610
+  KOA iteration 3/8
+    planet 1: val_accuracy=0.9633
+    planet 2: val_accuracy=0.9541
+  KOA iteration 4/8
+    planet 1: val_accuracy=0.9725
+    planet 2: val_accuracy=0.9656
+  KOA iteration 5/8
+    planet 1: val_accuracy=0.9656
+    planet 2: val_accuracy=0.9679
+  KOA iteration 6/8
+    planet 1: val_accuracy=0.9748
+    planet 2: val_accuracy=0.9702
+  KOA iteration 7/8
+    planet 1: val_accuracy=0.9427
+    planet 2: val_accuracy=0.9656
+  KOA iteration 8/8
+    planet 1: val_accuracy=0.9679
+    planet 2: val_accuracy=0.9656
+hyperparameters={'num_heads': 4, 'd_model': 128, 'dropout_rate': 0.15227176609375304, 'filters': 90, 'kernel_size': 5, 'learning_rate_log10': -3.379875282269102, 'weight_decay_log10': -4.500933918485742, 'koa_validation_accuracy': 0.9747706651687622, 'koa_search_seconds': 4451.559881444089}
+
+Epoch 14: ReduceLROnPlateau reducing learning rate to 0.00020849455904681236.
+
+Epoch 24: ReduceLROnPlateau reducing learning rate to 0.00010424727952340618.
+
+Epoch 29: ReduceLROnPlateau reducing learning rate to 5.212363976170309e-05.
+
+Epoch 34: ReduceLROnPlateau reducing learning rate to 2.6061819880851544e-05.
+
+Epoch 39: ReduceLROnPlateau reducing learning rate to 1.3030909940425772e-05.
+
+Epoch 44: ReduceLROnPlateau reducing learning rate to 1e-05.
+Epoch 47: early stopping
+Restoring model weights from the end of the best epoch: 27.
+
+Epoch 12: ReduceLROnPlateau reducing learning rate to 0.00020849455904681236.
+
+Epoch 22: ReduceLROnPlateau reducing learning rate to 0.00010424727952340618.
+
+Epoch 28: ReduceLROnPlateau reducing learning rate to 5.212363976170309e-05.
+
+Epoch 33: ReduceLROnPlateau reducing learning rate to 2.6061819880851544e-05.
+
+Epoch 38: ReduceLROnPlateau reducing learning rate to 1.3030909940425772e-05.
+
+Epoch 43: ReduceLROnPlateau reducing learning rate to 1e-05.
+Epoch 47: early stopping
+Restoring model weights from the end of the best epoch: 27.
+fold 6 raw_accuracy=0.9543 causal_accuracy=0.9543 causal_width=1
+finished. results saved to: /home/lcy/Series2Image/src/cnn-lstmwithattention/koa_configuration_ablation_6dataset/results/koa_p2_i8_e16/run_20260809_koa_config_ablation_deterministic_v2_seed0

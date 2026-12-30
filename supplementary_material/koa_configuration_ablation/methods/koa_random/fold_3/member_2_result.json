@@ -1,0 +1,8 @@
+{
+  "member": 2,
+  "seed": 20261104,
+  "best_epoch": 21,
+  "best_val_accuracy": 0.9784172773361206,
+  "training_seconds": 1307.8886515490012,
+  "weights": "/home/lcy/Series2Image/src/cnn-lstmwithattention/koa_configuration_ablation_6dataset/results/random_e16/run_20260809_koa_config_ablation_deterministic_v2_seed0/fold_3/member_2_best.weights.h5"
+}

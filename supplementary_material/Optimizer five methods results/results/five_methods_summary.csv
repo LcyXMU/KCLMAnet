@@ -1,0 +1,6 @@
+method,accuracy_percent,precision_percent,recall_percent,f1_score_percent
+Grid Search,95.72 ± 0.48,95.99 ± 0.41,95.72 ± 0.48,95.48 ± 0.56
+Independent Random Search,96.64 ± 0.58,96.63 ± 0.58,96.64 ± 0.58,96.55 ± 0.63
+Bayesian Optimization,95.26 ± 1.32,95.47 ± 1.09,95.26 ± 1.32,94.94 ± 1.54
+IChOA,95.57 ± 0.81,95.68 ± 0.71,95.57 ± 0.81,95.37 ± 0.96
+KOA (8x2),97.55 ± 0.26,97.55 ± 0.29,97.55 ± 0.26,97.51 ± 0.28

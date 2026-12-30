@@ -1,0 +1,8 @@
+{
+  "member": 2,
+  "seed": 20261304,
+  "best_epoch": 18,
+  "best_val_accuracy": 0.9599999785423279,
+  "training_seconds": 770.0198194780387,
+  "weights": "/home/lcy/Series2Image/src/cnn-lstmwithattention/redesigned_koa_6dataset/results/full/run_20260818_152801_redesigned_koa_formal_v1/fold_5/member_2_best.weights.h5"
+}

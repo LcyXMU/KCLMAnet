@@ -1,0 +1,65 @@
+{
+  "source_directory": "koa8x2_vs_random_search_fold_data/raw/koa8x2",
+  "files": [
+    {
+      "file": "supporting_data/fold_1_XMU1_confusion_matrix.csv",
+      "source": "koa8x2_vs_random_search_fold_data/raw/koa8x2/fold_1/confusion_matrix_raw.csv",
+      "sha256": "9f5a2572d25a4b75fa582ef9a05325d53d6432fbed5864bdca4a07f758d49c44"
+    },
+    {
+      "file": "supporting_data/fold_1_XMU1_test_predictions.csv",
+      "source": "koa8x2_vs_random_search_fold_data/raw/koa8x2/fold_1/test_predictions.csv",
+      "sha256": "2f72146c13c898ea565268481fea324b066c00a068d7c466724732a5284fa0a2"
+    },
+    {
+      "file": "supporting_data/fold_2_XMU2_confusion_matrix.csv",
+      "source": "koa8x2_vs_random_search_fold_data/raw/koa8x2/fold_2/confusion_matrix_raw.csv",
+      "sha256": "b57ab01b758de2ca289c52a8a8a121b7889ee790208c11771af2400eafd36586"
+    },
+    {
+      "file": "supporting_data/fold_2_XMU2_test_predictions.csv",
+      "source": "koa8x2_vs_random_search_fold_data/raw/koa8x2/fold_2/test_predictions.csv",
+      "sha256": "92ad82c8a5ffd162211d59ddcc59110e79b2bbbb7c9a40011d27b782b765a28f"
+    },
+    {
+      "file": "supporting_data/fold_3_XMU3_confusion_matrix.csv",
+      "source": "koa8x2_vs_random_search_fold_data/raw/koa8x2/fold_3/confusion_matrix_raw.csv",
+      "sha256": "89bc320251102790f0f40c3a5a515dd805839f7ceb041b5a9e348a3aa4acfc21"
+    },
+    {
+      "file": "supporting_data/fold_3_XMU3_test_predictions.csv",
+      "source": "koa8x2_vs_random_search_fold_data/raw/koa8x2/fold_3/test_predictions.csv",
+      "sha256": "6dcd6062bff2225e3d48e191fd6f0fd4b2efd1b1a3248e090bd99d00433ca197"
+    },
+    {
+      "file": "supporting_data/fold_4_XMU4_confusion_matrix.csv",
+      "source": "koa8x2_vs_random_search_fold_data/raw/koa8x2/fold_4/confusion_matrix_raw.csv",
+      "sha256": "395c3486ba9b5ae039a50b90b9d9ec7de7c5d36fc96041ed7d3264e97411d4cf"
+    },
+    {
+      "file": "supporting_data/fold_4_XMU4_test_predictions.csv",
+      "source": "koa8x2_vs_random_search_fold_data/raw/koa8x2/fold_4/test_predictions.csv",
+      "sha256": "b6eb8c503367b936ac9333e933282700a72e04c345e2521e6cf0e29ddb273aeb"
+    },
+    {
+      "file": "supporting_data/fold_5_XMU5_confusion_matrix.csv",
+      "source": "koa8x2_vs_random_search_fold_data/raw/koa8x2/fold_5/confusion_matrix_raw.csv",
+      "sha256": "ca3954b451192505a4161987fe47b1688d352951247bf7ffd71b986b0f7f2ef3"
+    },
+    {
+      "file": "supporting_data/fold_5_XMU5_test_predictions.csv",
+      "source": "koa8x2_vs_random_search_fold_data/raw/koa8x2/fold_5/test_predictions.csv",
+      "sha256": "1bd01cd40cfd42604d346ce36a383233558fd3f3c73da767428440b889b54c12"
+    },
+    {
+      "file": "supporting_data/fold_6_XMU6_confusion_matrix.csv",
+      "source": "koa8x2_vs_random_search_fold_data/raw/koa8x2/fold_6/confusion_matrix_raw.csv",
+      "sha256": "87b5fb134f19da8d9bacedd93337d9d040e9e4f69d50712c8cd1e9524cb1552e"
+    },
+    {
+      "file": "supporting_data/fold_6_XMU6_test_predictions.csv",
+      "source": "koa8x2_vs_random_search_fold_data/raw/koa8x2/fold_6/test_predictions.csv",
+      "sha256": "577bdb420e20cb02da715dc84133d8966603231109446659673282e9265e7e5e"
+    }
+  ]
+}

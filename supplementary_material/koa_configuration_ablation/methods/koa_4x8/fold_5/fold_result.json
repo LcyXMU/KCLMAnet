@@ -1,0 +1,66 @@
+{
+  "fold": 5,
+  "train_keys": [
+    "xmu_1",
+    "xmu_2",
+    "xmu_3",
+    "xmu_4"
+  ],
+  "val_keys": [
+    "xmu_6"
+  ],
+  "test_keys": [
+    "xmu_5"
+  ],
+  "hyperparameters": {
+    "num_heads": 4,
+    "d_model": 152,
+    "dropout_rate": 0.14020759559402018,
+    "filters": 53,
+    "kernel_size": 5,
+    "learning_rate_log10": -3.110394184731856,
+    "weight_decay_log10": -4.408570812630419,
+    "selection_validation_accuracy": 0.9571428596973419,
+    "koa_validation_accuracy": 0.9571428596973419,
+    "search_validation_accuracy": 0.9628571271896362,
+    "confirmation_validation_accuracy_std": 0.0040405762198909,
+    "confirmation_seconds": 777.3403034608345,
+    "koa_mode": "enhanced",
+    "koa_population_size": 4,
+    "koa_generations": 8,
+    "koa_candidate_evaluations": 32,
+    "koa_search_seconds": 12975.98222781485
+  },
+  "ensemble_members": [
+    {
+      "member": 1,
+      "seed": 20261303,
+      "best_epoch": 16,
+      "best_val_accuracy": 0.9628571271896362,
+      "training_seconds": 730.1828981388826,
+      "weights": "/home/lcy/Series2Image/src/cnn-lstmwithattention/redesigned_koa_6dataset/results/full/run_20260818_152801_redesigned_koa_formal_v1/fold_5/member_1_best.weights.h5"
+    },
+    {
+      "member": 2,
+      "seed": 20261304,
+      "best_epoch": 18,
+      "best_val_accuracy": 0.9599999785423279,
+      "training_seconds": 770.0198194780387,
+      "weights": "/home/lcy/Series2Image/src/cnn-lstmwithattention/redesigned_koa_6dataset/results/full/run_20260818_152801_redesigned_koa_formal_v1/fold_5/member_2_best.weights.h5"
+    }
+  ],
+  "causal_smoothing_width_selected_on_validation": 1,
+  "metrics_test_raw": {
+    "accuracy": 0.9921875,
+    "precision": 0.9923294690860215,
+    "recall": 0.9921875,
+    "f1_score": 0.9922321028056439
+  },
+  "metrics_test_causal": {
+    "accuracy": 0.9921875,
+    "precision": 0.9923294690860215,
+    "recall": 0.9921875,
+    "f1_score": 0.9922321028056439
+  },
+  "test_sample_count": 384
+}

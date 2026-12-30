@@ -1,0 +1,6 @@
+road_surface,correct_predictions,test_samples,pooled_recall_percent,fold_mean_recall_percent,fold_recall_sample_sd_percent,minimum_fold_recall_percent,maximum_fold_recall_percent
+Dirt road,315,346,91.0405,88.3809,13.5939,67.5000,98.6486
+Cobblestone road,333,359,92.7577,92.3776,7.3013,78.8462,100.0000
+Asphalt road,522,523,99.8088,99.7549,0.6004,98.5294,100.0000
+Bluestone road,515,516,99.8062,99.7748,0.5517,98.6486,100.0000
+Concrete road,577,578,99.8270,99.8084,0.4693,98.8506,100.0000

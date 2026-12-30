@@ -1,0 +1,58 @@
+{
+  "fold": 6,
+  "train_keys": [
+    "xmu_2",
+    "xmu_3",
+    "xmu_4",
+    "xmu_5"
+  ],
+  "val_keys": [
+    "xmu_1"
+  ],
+  "test_keys": [
+    "xmu_6"
+  ],
+  "hyperparameters": {
+    "num_heads": 4,
+    "d_model": 128,
+    "dropout_rate": 0.15227176609375304,
+    "filters": 90,
+    "kernel_size": 5,
+    "learning_rate_log10": -3.379875282269102,
+    "weight_decay_log10": -4.500933918485742,
+    "koa_validation_accuracy": 0.9747706651687622,
+    "koa_search_seconds": 4451.559881444089
+  },
+  "ensemble_members": [
+    {
+      "member": 1,
+      "seed": 20261403,
+      "best_epoch": 27,
+      "best_val_accuracy": 0.9839449524879456,
+      "training_seconds": 1465.4572560860543,
+      "weights": "/home/lcy/Series2Image/src/cnn-lstmwithattention/koa_configuration_ablation_6dataset/results/koa_p2_i8_e16/run_20260809_koa_config_ablation_deterministic_v2_seed0/fold_6/member_1_best.weights.h5"
+    },
+    {
+      "member": 2,
+      "seed": 20261404,
+      "best_epoch": 27,
+      "best_val_accuracy": 0.9839449524879456,
+      "training_seconds": 1466.8476292049745,
+      "weights": "/home/lcy/Series2Image/src/cnn-lstmwithattention/koa_configuration_ablation_6dataset/results/koa_p2_i8_e16/run_20260809_koa_config_ablation_deterministic_v2_seed0/fold_6/member_2_best.weights.h5"
+    }
+  ],
+  "causal_smoothing_width_selected_on_validation": 1,
+  "metrics_test_raw": {
+    "accuracy": 0.9542857142857143,
+    "precision": 0.964179850775421,
+    "recall": 0.9542857142857143,
+    "f1_score": 0.9546514346924944
+  },
+  "metrics_test_causal": {
+    "accuracy": 0.9542857142857143,
+    "precision": 0.964179850775421,
+    "recall": 0.9542857142857143,
+    "f1_score": 0.9546514346924944
+  },
+  "test_sample_count": 350
+}

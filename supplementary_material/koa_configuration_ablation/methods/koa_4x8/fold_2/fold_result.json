@@ -1,0 +1,66 @@
+{
+  "fold": 2,
+  "train_keys": [
+    "xmu_1",
+    "xmu_4",
+    "xmu_5",
+    "xmu_6"
+  ],
+  "val_keys": [
+    "xmu_3"
+  ],
+  "test_keys": [
+    "xmu_2"
+  ],
+  "hyperparameters": {
+    "num_heads": 6,
+    "d_model": 96,
+    "dropout_rate": 0.1,
+    "filters": 115,
+    "kernel_size": 3,
+    "learning_rate_log10": -4.0,
+    "weight_decay_log10": -5.496815030044522,
+    "selection_validation_accuracy": 0.9781420826911926,
+    "koa_validation_accuracy": 0.9781420826911926,
+    "search_validation_accuracy": 0.9808743000030518,
+    "confirmation_validation_accuracy_std": 0.003863938777781743,
+    "confirmation_seconds": 1348.56692603603,
+    "koa_mode": "enhanced",
+    "koa_population_size": 4,
+    "koa_generations": 8,
+    "koa_candidate_evaluations": 32,
+    "koa_search_seconds": 17975.597534296103
+  },
+  "ensemble_members": [
+    {
+      "member": 1,
+      "seed": 20261003,
+      "best_epoch": 9,
+      "best_val_accuracy": 0.9726775884628296,
+      "training_seconds": 1115.2340129769873,
+      "weights": "/home/lcy/Series2Image/src/cnn-lstmwithattention/redesigned_koa_6dataset/results/full/run_20260818_152801_redesigned_koa_formal_v1/fold_2/member_1_best.weights.h5"
+    },
+    {
+      "member": 2,
+      "seed": 20261004,
+      "best_epoch": 11,
+      "best_val_accuracy": 0.9754098653793335,
+      "training_seconds": 1189.3257887349464,
+      "weights": "/home/lcy/Series2Image/src/cnn-lstmwithattention/redesigned_koa_6dataset/results/full/run_20260818_152801_redesigned_koa_formal_v1/fold_2/member_2_best.weights.h5"
+    }
+  ],
+  "causal_smoothing_width_selected_on_validation": 3,
+  "metrics_test_raw": {
+    "accuracy": 0.981029810298103,
+    "precision": 0.9814960008049438,
+    "recall": 0.981029810298103,
+    "f1_score": 0.9811428000683885
+  },
+  "metrics_test_causal": {
+    "accuracy": 0.983739837398374,
+    "precision": 0.9839345716136004,
+    "recall": 0.983739837398374,
+    "f1_score": 0.9837942659416176
+  },
+  "test_sample_count": 369
+}

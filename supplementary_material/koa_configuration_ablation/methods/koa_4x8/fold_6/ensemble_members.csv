@@ -1,0 +1,3 @@
+member,seed,best_epoch,best_val_accuracy,training_seconds,weights
+1,20261403,24,0.9816513657569885,1991.8989732980262,/home/lcy/Series2Image/src/cnn-lstmwithattention/redesigned_koa_6dataset/results/full/run_20260818_152801_redesigned_koa_formal_v1/fold_6/member_1_best.weights.h5
+2,20261404,26,0.9839449524879456,2081.1232050680555,/home/lcy/Series2Image/src/cnn-lstmwithattention/redesigned_koa_6dataset/results/full/run_20260818_152801_redesigned_koa_formal_v1/fold_6/member_2_best.weights.h5

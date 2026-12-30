@@ -1,0 +1,16 @@
+{
+  "run_dir": "/home/lcy/Series2Image/src/cnn-lstmwithattention/redesigned_koa_6dataset/results/full/run_20260818_152801_redesigned_koa_formal_v1",
+  "folds": 6,
+  "accuracy_mean_percent": 97.34693807803279,
+  "accuracy_sample_std_percent": 1.2901489900405634,
+  "precision_mean_percent": 97.51609621803897,
+  "precision_sample_std_percent": 1.232656460157222,
+  "recall_mean_percent": 97.34693807803279,
+  "recall_sample_std_percent": 1.2901489900405634,
+  "f1_score_mean_percent": 97.30311915498844,
+  "f1_score_sample_std_percent": 1.3425720832213113,
+  "search_and_confirmation_seconds": 101518.31169337314,
+  "confirmation_seconds": 8022.222060064087,
+  "final_training_seconds": 15797.248891356867,
+  "complete_experiment_seconds": 117315.56058473
+}

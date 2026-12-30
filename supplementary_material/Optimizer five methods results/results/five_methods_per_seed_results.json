@@ -1,0 +1,122 @@
+[
+  {
+    "method": "Grid Search",
+    "seed": 0,
+    "accuracy_percent": 96.1,
+    "precision_percent": 96.41,
+    "recall_percent": 96.1,
+    "f1_score_percent": 95.89
+  },
+  {
+    "method": "Grid Search",
+    "seed": 1,
+    "accuracy_percent": 95.18,
+    "precision_percent": 95.58,
+    "recall_percent": 95.18,
+    "f1_score_percent": 94.84
+  },
+  {
+    "method": "Grid Search",
+    "seed": 2,
+    "accuracy_percent": 95.87,
+    "precision_percent": 95.97,
+    "recall_percent": 95.87,
+    "f1_score_percent": 95.71
+  },
+  {
+    "method": "Independent Random Search",
+    "seed": 0,
+    "accuracy_percent": 96.1,
+    "precision_percent": 96.07,
+    "recall_percent": 96.1,
+    "f1_score_percent": 95.99
+  },
+  {
+    "method": "Independent Random Search",
+    "seed": 1,
+    "accuracy_percent": 96.56,
+    "precision_percent": 96.59,
+    "recall_percent": 96.56,
+    "f1_score_percent": 96.44
+  },
+  {
+    "method": "Independent Random Search",
+    "seed": 2,
+    "accuracy_percent": 97.25,
+    "precision_percent": 97.23,
+    "recall_percent": 97.25,
+    "f1_score_percent": 97.22
+  },
+  {
+    "method": "Bayesian Optimization",
+    "seed": 0,
+    "accuracy_percent": 94.5,
+    "precision_percent": 94.84,
+    "recall_percent": 94.5,
+    "f1_score_percent": 94.03
+  },
+  {
+    "method": "Bayesian Optimization",
+    "seed": 1,
+    "accuracy_percent": 96.79,
+    "precision_percent": 96.72,
+    "recall_percent": 96.79,
+    "f1_score_percent": 96.72
+  },
+  {
+    "method": "Bayesian Optimization",
+    "seed": 2,
+    "accuracy_percent": 94.5,
+    "precision_percent": 94.85,
+    "recall_percent": 94.5,
+    "f1_score_percent": 94.07
+  },
+  {
+    "method": "IChOA",
+    "seed": 0,
+    "accuracy_percent": 95.64,
+    "precision_percent": 95.84,
+    "recall_percent": 95.64,
+    "f1_score_percent": 95.42
+  },
+  {
+    "method": "IChOA",
+    "seed": 1,
+    "accuracy_percent": 96.33,
+    "precision_percent": 96.3,
+    "recall_percent": 96.33,
+    "f1_score_percent": 96.31
+  },
+  {
+    "method": "IChOA",
+    "seed": 2,
+    "accuracy_percent": 94.72,
+    "precision_percent": 94.9,
+    "recall_percent": 94.72,
+    "f1_score_percent": 94.39
+  },
+  {
+    "method": "KOA (8x2)",
+    "seed": 0,
+    "accuracy_percent": 97.25,
+    "precision_percent": 97.21,
+    "recall_percent": 97.25,
+    "f1_score_percent": 97.19
+  },
+  {
+    "method": "KOA (8x2)",
+    "seed": 1,
+    "accuracy_percent": 97.71,
+    "precision_percent": 97.72,
+    "recall_percent": 97.71,
+    "f1_score_percent": 97.69
+  },
+  {
+    "method": "KOA (8x2)",
+    "seed": 2,
+    "accuracy_percent": 97.71,
+    "precision_percent": 97.73,
+    "recall_percent": 97.71,
+    "f1_score_percent": 97.66
+  }
+]

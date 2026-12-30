@@ -1,0 +1,3 @@
+member,seed,best_epoch,best_val_accuracy,training_seconds,weights
+1,20261003,22,0.9754098653793335,1270.2248469749466,/home/lcy/Series2Image/src/cnn-lstmwithattention/koa_configuration_ablation_6dataset/results/koa_p4_i4_e16/run_20260809_koa_config_ablation_deterministic_v2_seed0/fold_2/member_1_best.weights.h5
+2,20261004,9,0.9726775884628296,881.6178645549808,/home/lcy/Series2Image/src/cnn-lstmwithattention/koa_configuration_ablation_6dataset/results/koa_p4_i4_e16/run_20260809_koa_config_ablation_deterministic_v2_seed0/fold_2/member_2_best.weights.h5

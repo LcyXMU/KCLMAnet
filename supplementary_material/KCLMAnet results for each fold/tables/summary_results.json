@@ -1,0 +1,72 @@
+{
+  "method": "KOA-CNN-LSTM with Multi-Head Attention",
+  "configuration": "KOA 8x2",
+  "metric_definition": "Overall precision, recall, and F1-score are weighted averages.",
+  "fold_summary": {
+    "folds": 6,
+    "accuracy_percent_mean": 97.45535938992403,
+    "accuracy_percent_sample_sd": 1.524358176354157,
+    "accuracy_percent_formatted": "97.46 ± 1.52",
+    "precision_percent_mean": 97.5842187824649,
+    "precision_percent_sample_sd": 1.4498391485382094,
+    "precision_percent_formatted": "97.58 ± 1.45",
+    "recall_percent_mean": 97.45535938992403,
+    "recall_percent_sample_sd": 1.524358176354157,
+    "recall_percent_formatted": "97.46 ± 1.52",
+    "f1_score_percent_mean": 97.40734021033204,
+    "f1_score_percent_sample_sd": 1.5821516128415207,
+    "f1_score_percent_formatted": "97.41 ± 1.58"
+  },
+  "class_recall_summary": [
+    {
+      "road_surface": "Dirt road",
+      "correct_predictions": 315,
+      "test_samples": 346,
+      "pooled_recall_percent": 91.04046242774567,
+      "fold_mean_recall_percent": 88.38091198424041,
+      "fold_recall_sample_sd_percent": 13.59389947107193,
+      "minimum_fold_recall_percent": 67.5,
+      "maximum_fold_recall_percent": 98.64864864864865
+    },
+    {
+      "road_surface": "Cobblestone road",
+      "correct_predictions": 333,
+      "test_samples": 359,
+      "pooled_recall_percent": 92.75766016713092,
+      "fold_mean_recall_percent": 92.37756116432587,
+      "fold_recall_sample_sd_percent": 7.301311859810699,
+      "minimum_fold_recall_percent": 78.84615384615384,
+      "maximum_fold_recall_percent": 100.0
+    },
+    {
+      "road_surface": "Asphalt road",
+      "correct_predictions": 522,
+      "test_samples": 523,
+      "pooled_recall_percent": 99.80879541108987,
+      "fold_mean_recall_percent": 99.75490196078431,
+      "fold_recall_sample_sd_percent": 0.600365133035092,
+      "minimum_fold_recall_percent": 98.52941176470588,
+      "maximum_fold_recall_percent": 100.0
+    },
+    {
+      "road_surface": "Bluestone road",
+      "correct_predictions": 515,
+      "test_samples": 516,
+      "pooled_recall_percent": 99.8062015503876,
+      "fold_mean_recall_percent": 99.77477477477477,
+      "fold_recall_sample_sd_percent": 0.5516868790052215,
+      "minimum_fold_recall_percent": 98.64864864864865,
+      "maximum_fold_recall_percent": 100.0
+    },
+    {
+      "road_surface": "Concrete road",
+      "correct_predictions": 577,
+      "test_samples": 578,
+      "pooled_recall_percent": 99.82698961937716,
+      "fold_mean_recall_percent": 99.80842911877396,
+      "fold_recall_sample_sd_percent": 0.4692509085791532,
+      "minimum_fold_recall_percent": 98.85057471264368,
+      "maximum_fold_recall_percent": 100.0
+    }
+  ]
+}

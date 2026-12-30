@@ -1,0 +1,11 @@
+{
+  "num_heads": 4,
+  "d_model": 128,
+  "dropout_rate": 0.20624111420574315,
+  "filters": 90,
+  "kernel_size": 5,
+  "learning_rate_log10": -3.501217745824384,
+  "weight_decay_log10": -4.525053356291734,
+  "koa_validation_accuracy": 0.9972899556159973,
+  "koa_search_seconds": 3894.340532629052
+}

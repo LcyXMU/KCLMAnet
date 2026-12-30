@@ -1,0 +1,19 @@
+{
+  "num_heads": 3,
+  "d_model": 90,
+  "dropout_rate": 0.23871410121969838,
+  "filters": 97,
+  "kernel_size": 4,
+  "learning_rate_log10": -3.709519211440394,
+  "weight_decay_log10": -3.710116817623271,
+  "selection_validation_accuracy": 0.9869791567325592,
+  "koa_validation_accuracy": 0.9869791567325592,
+  "search_validation_accuracy": 0.9973958134651184,
+  "confirmation_validation_accuracy_std": 0.0036828337697304312,
+  "confirmation_seconds": 1188.0152097379323,
+  "koa_mode": "enhanced",
+  "koa_population_size": 4,
+  "koa_generations": 8,
+  "koa_candidate_evaluations": 32,
+  "koa_search_seconds": 15047.349644470029
+}

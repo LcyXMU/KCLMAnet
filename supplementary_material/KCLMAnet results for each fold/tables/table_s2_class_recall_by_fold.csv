@@ -1,0 +1,7 @@
+fold,test_subset,vehicle,dirt_road_recall_percent,cobblestone_road_recall_percent,asphalt_road_recall_percent,bluestone_road_recall_percent,concrete_road_recall_percent
+1,XMU1,Nissan,75.0000,97.0588,100.0000,100.0000,100.0000
+2,XMU2,Nissan,98.6486,91.4286,100.0000,98.6486,98.8506
+3,XMU3,Nissan,93.6170,93.1818,100.0000,100.0000,100.0000
+4,XMU4,Buick,67.5000,93.7500,100.0000,100.0000,100.0000
+5,XMU5,Buick,98.0198,100.0000,100.0000,100.0000,100.0000
+6,XMU6,Buick,97.5000,78.8462,98.5294,100.0000,100.0000

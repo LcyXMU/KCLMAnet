@@ -1,0 +1,66 @@
+{
+  "fold": 6,
+  "train_keys": [
+    "xmu_2",
+    "xmu_3",
+    "xmu_4",
+    "xmu_5"
+  ],
+  "val_keys": [
+    "xmu_1"
+  ],
+  "test_keys": [
+    "xmu_6"
+  ],
+  "hyperparameters": {
+    "num_heads": 6,
+    "d_model": 120,
+    "dropout_rate": 0.1,
+    "filters": 136,
+    "kernel_size": 6,
+    "learning_rate_log10": -3.552948787502853,
+    "weight_decay_log10": -4.334997159326015,
+    "selection_validation_accuracy": 0.982798159122467,
+    "koa_validation_accuracy": 0.982798159122467,
+    "search_validation_accuracy": 0.9816513657569885,
+    "confirmation_validation_accuracy_std": 0.0016218107306992023,
+    "confirmation_seconds": 1767.4944859440438,
+    "koa_mode": "enhanced",
+    "koa_population_size": 4,
+    "koa_generations": 8,
+    "koa_candidate_evaluations": 32,
+    "koa_search_seconds": 20046.015058750985
+  },
+  "ensemble_members": [
+    {
+      "member": 1,
+      "seed": 20261403,
+      "best_epoch": 24,
+      "best_val_accuracy": 0.9816513657569885,
+      "training_seconds": 1991.8989732980262,
+      "weights": "/home/lcy/Series2Image/src/cnn-lstmwithattention/redesigned_koa_6dataset/results/full/run_20260818_152801_redesigned_koa_formal_v1/fold_6/member_1_best.weights.h5"
+    },
+    {
+      "member": 2,
+      "seed": 20261404,
+      "best_epoch": 26,
+      "best_val_accuracy": 0.9839449524879456,
+      "training_seconds": 2081.1232050680555,
+      "weights": "/home/lcy/Series2Image/src/cnn-lstmwithattention/redesigned_koa_6dataset/results/full/run_20260818_152801_redesigned_koa_formal_v1/fold_6/member_2_best.weights.h5"
+    }
+  ],
+  "causal_smoothing_width_selected_on_validation": 1,
+  "metrics_test_raw": {
+    "accuracy": 0.9657142857142857,
+    "precision": 0.9724929971988796,
+    "recall": 0.9657142857142857,
+    "f1_score": 0.9660861652579398
+  },
+  "metrics_test_causal": {
+    "accuracy": 0.9657142857142857,
+    "precision": 0.9724929971988796,
+    "recall": 0.9657142857142857,
+    "f1_score": 0.9660861652579398
+  },
+  "test_sample_count": 350
+}

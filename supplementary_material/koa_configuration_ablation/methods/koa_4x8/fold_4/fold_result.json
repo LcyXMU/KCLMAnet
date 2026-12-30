@@ -1,0 +1,66 @@
+{
+  "fold": 4,
+  "train_keys": [
+    "xmu_1",
+    "xmu_2",
+    "xmu_3",
+    "xmu_6"
+  ],
+  "val_keys": [
+    "xmu_5"
+  ],
+  "test_keys": [
+    "xmu_4"
+  ],
+  "hyperparameters": {
+    "num_heads": 3,
+    "d_model": 90,
+    "dropout_rate": 0.23871410121969838,
+    "filters": 97,
+    "kernel_size": 4,
+    "learning_rate_log10": -3.709519211440394,
+    "weight_decay_log10": -3.710116817623271,
+    "selection_validation_accuracy": 0.9869791567325592,
+    "koa_validation_accuracy": 0.9869791567325592,
+    "search_validation_accuracy": 0.9973958134651184,
+    "confirmation_validation_accuracy_std": 0.0036828337697304312,
+    "confirmation_seconds": 1188.0152097379323,
+    "koa_mode": "enhanced",
+    "koa_population_size": 4,
+    "koa_generations": 8,
+    "koa_candidate_evaluations": 32,
+    "koa_search_seconds": 15047.349644470029
+  },
+  "ensemble_members": [
+    {
+      "member": 1,
+      "seed": 20261203,
+      "best_epoch": 9,
+      "best_val_accuracy": 0.9947916865348816,
+      "training_seconds": 952.5077976209577,
+      "weights": "/home/lcy/Series2Image/src/cnn-lstmwithattention/redesigned_koa_6dataset/results/full/run_20260818_152801_redesigned_koa_formal_v1/fold_4/member_1_best.weights.h5"
+    },
+    {
+      "member": 2,
+      "seed": 20261204,
+      "best_epoch": 4,
+      "best_val_accuracy": 0.9583333134651184,
+      "training_seconds": 792.2904484369792,
+      "weights": "/home/lcy/Series2Image/src/cnn-lstmwithattention/redesigned_koa_6dataset/results/full/run_20260818_152801_redesigned_koa_formal_v1/fold_4/member_2_best.weights.h5"
+    }
+  ],
+  "causal_smoothing_width_selected_on_validation": 1,
+  "metrics_test_raw": {
+    "accuracy": 0.9544364508393285,
+    "precision": 0.9547335757767412,
+    "recall": 0.9544364508393285,
+    "f1_score": 0.9526142813693176
+  },
+  "metrics_test_causal": {
+    "accuracy": 0.9544364508393285,
+    "precision": 0.9547335757767412,
+    "recall": 0.9544364508393285,
+    "f1_score": 0.9526142813693176
+  },
+  "test_sample_count": 417
+}

@@ -1,0 +1,7 @@
+fold,test_subset,vehicle,test_samples,accuracy_percent,precision_percent,recall_percent,f1_score_percent
+1,XMU1,Nissan,436,96.7890,96.8901,96.7890,96.6674
+2,XMU2,Nissan,369,98.3740,98.3790,98.3740,98.3653
+3,XMU3,Nissan,366,98.3607,98.3511,98.3607,98.3536
+4,XMU4,Buick,417,95.4436,95.4162,95.4436,95.2460
+5,XMU5,Buick,384,99.4792,99.5117,99.4792,99.4850
+6,XMU6,Buick,350,96.2857,96.9572,96.2857,96.3268

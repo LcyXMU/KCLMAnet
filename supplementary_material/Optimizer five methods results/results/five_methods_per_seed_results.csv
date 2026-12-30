@@ -1,0 +1,16 @@
+method,seed,accuracy_percent,precision_percent,recall_percent,f1_score_percent
+Grid Search,0,96.1,96.41,96.1,95.89
+Grid Search,1,95.18,95.58,95.18,94.84
+Grid Search,2,95.87,95.97,95.87,95.71
+Independent Random Search,0,96.1,96.07,96.1,95.99
+Independent Random Search,1,96.56,96.59,96.56,96.44
+Independent Random Search,2,97.25,97.23,97.25,97.22
+Bayesian Optimization,0,94.5,94.84,94.5,94.03
+Bayesian Optimization,1,96.79,96.72,96.79,96.72
+Bayesian Optimization,2,94.5,94.85,94.5,94.07
+IChOA,0,95.64,95.84,95.64,95.42
+IChOA,1,96.33,96.3,96.33,96.31
+IChOA,2,94.72,94.9,94.72,94.39
+KOA (8x2),0,97.25,97.21,97.25,97.19
+KOA (8x2),1,97.71,97.72,97.71,97.69
+KOA (8x2),2,97.71,97.73,97.71,97.66
